@@ -12,9 +12,9 @@
 
 ## Compétences
 
-- **Backend, web et mobile** : Python, Django, Django REST Framework, FastAPI, Celery, PHP, Symfony, JavaScript, React, Flutter/Dart, Java, C++ et C#.
-- **Data et IA** : SQL, PostgreSQL, MySQL, SQLite, SingleStore, NoSQL, NumPy, Pandas, Scikit-learn, Power BI, Power Query, agents IA, RAG et LLM locaux, Spark/PySpark, HDFS et YARN.
-- **DevOps et systèmes** : Docker, Docker Compose, Git/GitHub, Linux/WSL2, CI/CD, n8n, VLAN et réseaux ; notions d'ISO 27006 et d'EBIOS RM.
+- **Backend, web et mobile** : Python, Django, Django REST Framework, FastAPI, Celery, PHP, Symfony, JavaScript/TypeScript, React, Angular, Strapi, Flutter/Dart, Java, C++ et C#.
+- **Data et IA** : SQL, PostgreSQL, MySQL, SQLite, SingleStore, Firebase, NumPy, Pandas, Scikit-learn, Power BI, Power Query, API Gemini, agents IA, RAG et LLM locaux, Spark/PySpark, HDFS et YARN.
+- **DevOps et systèmes** : Docker, Docker Compose, Git/GitHub, Linux/WSL2, GitHub Actions, GitLab CI, n8n, Postman, VLAN et réseaux ; notions d'ISO 27006 et d'EBIOS RM.
 
 ## Projets phares
 
@@ -29,9 +29,11 @@ Autres réalisations et projets : **TEUKshop** (Flutter, Django REST et chatbot)
 
 - **Mastère 1 Expert IT / Systèmes d'Information**, IRIS Paris, 2026–2027.
 - **Diplôme d'Ingénieur des Travaux Informatiques / Licence Pro Génie Logiciel**, IAI Cameroun, 2022–2025.
-- **Complexe DJOUF INTER** : administration logiciels/systèmes, développement applicatif et DevOps, octobre 2025–septembre 2026.
-- **TRUESITE TECHNOLOGY** : stage développement full-stack, juin–octobre 2025.
-- **AFEC CAMEROUN** : stage systèmes, réseaux et IoT, juillet–octobre 2024.
+- **Complexe DJOUF INTER** : ERP Django, Docker, reporting SQL/Power BI et administration systèmes/réseaux, octobre 2025–septembre 2026.
+- **TRUESITE TECHNOLOGY** : stage full-stack et IA — API Django, PostgreSQL, Gemini et interfaces web/mobile, juin–octobre 2025.
+- **AFEC CAMEROUN** : stage systèmes, réseaux et IoT — VLAN, capteurs et interface Flutter/Firebase, juillet–octobre 2024.
+
+**Langues** : français (langue de travail) · anglais professionnel et technique.
 
 ## Contact
 

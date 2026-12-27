@@ -8,7 +8,6 @@
 
 - **Stage de 4 à 6 mois** dès janvier/février 2027 — rythme de 3 semaines sur 4.
 - **Alternance en Mastère 2** dès septembre 2027.
-- **Job étudiant** jusqu'à 20 h/semaine, en soirée et le week-end.
 
 ## Compétences
 
